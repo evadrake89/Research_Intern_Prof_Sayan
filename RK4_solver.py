@@ -24,11 +24,12 @@ def drone_dynamics(t, state):
 
 # state = [y_0, v_0]
 state = np.array([y_0, v_0], dtype=np.float64)
+# state = [y_0, v_0]
 time = 0.0
 
 while(time <= sim_time):
     # state_prime = drone_dynamics(dt, state)
-    # state[0] = y_0 - state_prime[1]*dt
+    # state[0] = y_0 + state_prime[1]*dt
     # state[1] = state_prime[0]
     k1 = drone_dynamics(time, state)
     k2 = drone_dynamics(time + dt/2, state + k1*dt/2)
