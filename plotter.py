@@ -32,7 +32,7 @@ plt.grid()
 
 # Plot 3: Phase Space
 plt.subplot(3, 1, 3)
-plt.plot(x_log, v_log, label='Phase Space', color='red')
+plt.plot(x_log[3000:3999], v_log[3000:3999], label='Phase Space', color='red')
 plt.title('Velocity vs Position (Phase Space)')
 plt.xlabel('Position (m)')
 plt.ylabel('Velocity (m/s)')
